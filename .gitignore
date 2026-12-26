@@ -1,0 +1,13 @@
+# File oggetto e compilati C/C++
+*.o
+*.out
+*.exe
+compito
+
+# Documentazione generata da Doxygen
+doc/
+
+# File di sistema e IDE
+.vscode/
+.DS_Store
+Thumbs.db
